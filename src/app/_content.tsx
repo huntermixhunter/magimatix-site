@@ -216,6 +216,14 @@ export const portfolio = [
     url: "https://anandaloka.org/",
     tags: ["Web Design", "Community"],
   },
+  {
+    title: "SaiSaiPro",
+    description:
+      "Corporate consultation in financial services and global logistics. Dark, cinematic design with a gold identity and a direct inquiry form.",
+    image: "/portfolio-saisaipro.jpg",
+    url: "https://saisaipro.com/",
+    tags: ["Web Design", "Business"],
+  },
 ];
 
 // ── Process ──────────────────────────────────────────────────────────────────
