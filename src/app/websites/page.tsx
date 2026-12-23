@@ -107,14 +107,14 @@ export default function WebsitesPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+          <div className="flex flex-wrap justify-center gap-8 reveal">
             {portfolio.map((project) => (
               <a
                 key={project.title}
                 href={project.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="glass service-card rounded-2xl overflow-hidden group block md:max-lg:last:odd:col-span-2 md:max-lg:last:odd:justify-self-center md:max-lg:last:odd:w-[calc(50%-1rem)]"
+                className="glass service-card rounded-2xl overflow-hidden group block w-full md:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)]"
               >
                 <div className="relative overflow-hidden">
                   <Image

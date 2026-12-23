@@ -208,6 +208,14 @@ export const portfolio = [
     url: "https://selkirksprinklers.com/",
     tags: ["Web Design", "Business"],
   },
+  {
+    title: "Ananda Loka",
+    description:
+      "Community network for ashrams, ecovillages, and conscious communities. Built around an interactive globe that maps every hub.",
+    image: "/portfolio-anandaloka.jpg",
+    url: "https://anandaloka.org/",
+    tags: ["Web Design", "Community"],
+  },
 ];
 
 // ── Process ──────────────────────────────────────────────────────────────────
