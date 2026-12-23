@@ -212,7 +212,7 @@ export const portfolio = [
     title: "Ananda Loka",
     description:
       "Community network for ashrams, ecovillages, and conscious communities. Built around an interactive globe that maps every hub.",
-    image: "/portfolio-anandaloka.jpg",
+    image: "/portfolio-anandaloka-aurora.jpg",
     url: "https://anandaloka.org/",
     tags: ["Web Design", "Community"],
   },
